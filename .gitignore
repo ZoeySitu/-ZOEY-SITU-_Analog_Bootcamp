@@ -10,3 +10,7 @@ Thumbs.db
 .venv/
 .tools/
 .tmp/
+docs/node_modules/
+node_modules/
+docs/package-lock.json
+analog/library/
