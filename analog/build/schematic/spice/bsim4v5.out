@@ -1,0 +1,5 @@
+
+Checking parameters for BSIM 4.5 model x1.xm7:sky130_fd_pr__nfet_01v8__model.5
+Fatal: Dsub = -0.0993972 is negative.
+Fatal: Drout = -0.0993972 is negative.
+Warning: Eta0 = -0.0902756 is negative.

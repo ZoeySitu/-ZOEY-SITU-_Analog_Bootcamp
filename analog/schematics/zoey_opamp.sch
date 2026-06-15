@@ -50,6 +50,8 @@ N 160 -330 390 -330 {lab=#net2}
 N 160 -330 160 -280 {lab=#net2}
 N -150 -280 -150 -240 {lab=#net2}
 N -150 -240 -150 -210 {lab=#net2}
+N 460 -240 460 -220 {lab=#net2}
+N 460 -170 550 -170 {lab=VOUT}
 C {sky130_fd_pr/nfet_01v8.sym} -130 -50 0 0 {name=M1
 L=1
 W=5
@@ -130,8 +132,8 @@ C {devices/iopin.sym} -40 80 0 0 {name=p7 lab=VSS dir=inout}
 C {devices/opin.sym} 550 -170 0 0 {name=p12 lab=VOUT dir=out}
 C {sky130_fd_pr/pfet_01v8.sym} 530 -240 0 0 {name=M6
 L=1
-W=40
-nf=6
+W=80
+nf=1
 mult=1
 ad="'int((nf+1)/2) * W/nf * 0.29'" 
 pd="'2*int((nf+1)/2) * (W/nf + 0.29)'"
@@ -144,8 +146,8 @@ spiceprefix=X
 }
 C {sky130_fd_pr/nfet_01v8.sym} 530 -120 0 0 {name=M7
 L=1
-W=20
-nf=6
+W=40
+nf=1
 mult=1
 ad="'int((nf+1)/2) * W/nf * 0.29'" 
 pd="'2*int((nf+1)/2) * (W/nf + 0.29)'"
@@ -156,3 +158,8 @@ sa=0 sb=0 sd=0
 model=nfet_01v8
 spiceprefix=X
 }
+C {devices/capa.sym} 460 -200 0 0 {name=C1
+m=1
+value=2p
+footprint=1206
+device="ceramic capacitor"}
